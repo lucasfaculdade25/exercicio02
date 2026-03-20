@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Sistema de Triagem - Missão Marte 2030</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Classes de Resultado */
+        .apto {
+            background-color: #d4edda;
+            color: #155724;
+            display: block !important;
+        }
+
+        .inapto {
+            background-color: #f8d7da;
+            color: #721c24;
+            display: block !important;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Triagem de Astronautas</h1>
+        <p class="subtitle">Missão Marte 2030 - Agência Espacial Brasileira</p>
+
+        <!-- Formulário -->
+        <div class="form-group">
+            <label>Idade do Candidato:</label>
+            <input type="number" id="idade" placeholder="Ex: 25">
+            <br><br>
+            <label>Informe sua nota:</label>
+            <input type="number" id="horasVoo" placeholder="Ex: 1000">
+            <br><br>
+            <label>Informe sua nota:</label>
+            <input type="number" id="nota" placeholder="Ex: 8">
+        </div>
+
+        <!-- Botão de Ação -->
+        <button onclick="avaliarCandidato()">Avaliar Candidato</button>
+
+        <!-- Resultado -->
+        <p id="resultado">resultado</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
